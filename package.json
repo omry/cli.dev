@@ -2,7 +2,7 @@
   "name": "cli.dev",
   "version": "0.0.0",
   "private": true,
-  "packageManager": "pnpm@11.21.0",
+  "packageManager": "pnpm@11.28.5",
   "description": "The cli.dev ecosystem portal",
   "scripts": {
     "start": "docusaurus start --port 9987",
