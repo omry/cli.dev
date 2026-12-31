@@ -11,7 +11,7 @@ identity, and release lifecycle.
 The JavaScript toolchain follows the Hydra website:
 
 - Node.js 24 or newer
-- pnpm 11.21 through Corepack
+- pnpm 11.28 through Corepack
 - Docusaurus 3.10 with its v4 future flags and Faster toolchain enabled
 - React 19 and TypeScript
 
@@ -47,8 +47,8 @@ The production site is written to `build/`.
 checks this website using `.github/node-maintenance.json` and the pinned
 `.github/workflows/dependency-audit.yml` caller. It inherits
 [shared defaults](https://github.com/hydra-ecosystem/github-actions/blob/main/defaults/node-maintenance.json):
-Node 24, pnpm 11.21.0, a ten-day release cooldown, weekly security checks,
-and quarterly routine upgrades.
+Node 24, a ten-day release cooldown, weekly security checks, and quarterly
+routine upgrades. The local configuration selects pnpm 11.28.5.
 
 Open **Actions → Node dependency maintenance → Run workflow** on `main` and choose
 **security** to check for compatible security fixes, or **upgrades** to include
